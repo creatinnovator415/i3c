@@ -112,7 +112,7 @@ class i3c_driver extends uvm_driver #(i3c_seq_item); // Defines the driver class
             seq_item_port.get_next_item(item); // Blocks until a new transaction is available from the sequencer.
 
             // 1. Send Start condition
-            i3c_staㄎrt();
+            i3c_start();
 
             // 2. Send slave address and R/W bit
             addr_byte = {item.addr, item.rw};
